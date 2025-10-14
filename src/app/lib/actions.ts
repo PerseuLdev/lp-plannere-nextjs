@@ -65,3 +65,4 @@ export async function submitQuizAndSendReward(
     return { error: "Algo deu muito errado no servidor. Contate o suporte." };
   }
 }
+// Forçando um novo deploy em: 14/10/2025 02:59
