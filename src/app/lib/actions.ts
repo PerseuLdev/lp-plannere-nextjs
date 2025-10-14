@@ -31,7 +31,7 @@ export async function submitQuizAndSendReward(
     const { data, error } = await resend.emails.send({
       from: "Plannere <contato@plannere.shop>", // IMPORTANTE: Use um email do seu domínio verificado no Resend
       to: [email], // Envia para o email que o usuário digitou
-      subject: "Aqui está sua recompensa da Plannere! ✨",
+      subject: "Aqui está sua recompensa da Plannerê! ✨",
       react: RewardEmailTemplate({
         productUrl:
           "https://drive.google.com/drive/folders/13yIilUHFmW9RISf-deJeMU_QbqDmNQXW", // Substitua pelo link real
@@ -49,7 +49,7 @@ export async function submitQuizAndSendReward(
     // 2. (Opcional, mas recomendado) Envia uma notificação para você mesmo
     await resend.emails.send({
       from: "Notificação do Site <sistema@plannere.shop>",
-      to: ["seu-email-pessoal@gmail.com"], // Coloque seu email aqui
+      to: ["contato.plannere@gmail.com"], // Coloque seu email aqui
       subject: "🎉 Novo Lead Capturado na LP!",
       html: `<p>Um novo lead se cadastrou com o email: <strong>${email}</strong></p>`,
     });
