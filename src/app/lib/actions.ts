@@ -29,7 +29,7 @@ export async function submitQuizAndSendReward(
   try {
     // 1. Tenta enviar o email para o seu novo lead
     const { data, error } = await resend.emails.send({
-      from: "Plannere <contato@plannere.shop>", // IMPORTANTE: Use um email do seu domínio verificado no Resend
+      from: "Plannerê <contato@plannere.shop>", // IMPORTANTE: Use um email do seu domínio verificado no Resend
       to: [email], // Envia para o email que o usuário digitou
       subject: "Aqui está sua recompensa da Plannerê! ✨",
       react: RewardEmailTemplate({
