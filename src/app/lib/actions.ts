@@ -49,7 +49,7 @@ export async function submitQuizAndSendReward(
     // 2. (Opcional, mas recomendado) Envia uma notificação para você mesmo
     await resend.emails.send({
       from: "Notificação do Site <sistema@plannere.shop>",
-      to: ["contato.plannere@gmail.com"], // Coloque seu email aqui
+      to: ["plannere.contato@gmail.com"], // Coloque seu email aqui
       subject: "🎉 Novo Lead Capturado na LP!",
       html: `<p>Um novo lead se cadastrou com o email: <strong>${email}</strong></p>`,
     });
